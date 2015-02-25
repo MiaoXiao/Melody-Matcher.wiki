@@ -1,4 +1,5 @@
 **Name for the Game**
+<br>
 We need some really cool name for our game.
 
 **Dynamic Timer**
