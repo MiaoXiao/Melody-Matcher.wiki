@@ -1,3 +1,6 @@
+**Name for the Game**
+We need some really cool name for our game.
+
 **Dynamic Timer**
 <br>
 Timer will decrease as the game goes on, and will reset if the user correctly inputs a melody. If the time reaches 0, the game will end.
