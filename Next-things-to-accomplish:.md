@@ -30,6 +30,11 @@ Certain settings that are turned on should give a score multiplier for any game.
 <br>
 An option to highlight the FIRST note in a melody. This is a great tool to help newer players. By default, this should be on, but if it is turned off, there should be a score multiplier.
 
+**Key Typing**
+<br>
+Instead of clicking on piano keys, the user should also be able to press keys on their keyboard in order to play sounds. There should also be a hotkey for playing the melody.
+
+
 **Slick Pages**
 <br>
 Make the HTML pages look as slick and fancy as possible!
